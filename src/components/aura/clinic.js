@@ -17,7 +17,7 @@ export const CONTACT = {
   name: 'Dental Villa- Orthodontic Center and Speciality Dental Clinic',
   shortName: 'Dental Villa',
   tagline: 'Balkhu, Kuleshwor Road, Kathmandu',
-  slogan: 'Dental Home for Dental Excellence',
+  slogan: 'Best Dental Clinic in Kathmandu',
   phoneDisplay: '+977 9860042395',
   phoneHref: 'tel:+9779860042395',
   landlineDisplay: '+977-1-5376659',

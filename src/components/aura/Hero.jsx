@@ -62,6 +62,15 @@ export default function Hero() {
 
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-14 px-5 pb-24 pt-32 sm:px-8 sm:pb-28 sm:pt-36 md:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] md:gap-12 lg:min-h-screen lg:gap-20 lg:pb-28 lg:pt-36">
         <motion.div style={{ y: copyY, opacity: copyOpacity }}>
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.4, delay: 0.05, ease: EASE }}
+            className="mb-3 text-xs font-semibold tracking-[0.14em] text-primary sm:text-sm"
+          >
+            Dental home for dental Excellence
+          </motion.p>
+
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}

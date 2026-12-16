@@ -23,7 +23,7 @@ export default function Philosophy() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-24">
           <SectionHeading
-            eyebrow="Dental Home for Dental Excellence"
+            eyebrow="Best Dental Clinic in Kathmandu"
             title="Specialist care in a calm, family-friendly clinic."
             lead="Dental Villa was established by a team of qualified and experienced dental specialists committed to safe, sterile, and affordable oral health care. From consultant-led braces to painless root canals, every visit puts your comfort first."
           />

@@ -18,7 +18,7 @@ const DIRECTIONS_HREF =
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-border pb-28 pt-16 sm:pb-16">
+    <footer id="contact" className="relative scroll-mt-24 border-t border-border pb-28 pt-16 sm:pb-16">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.2fr_0.6fr_1fr_1.1fr]">
           <div>
@@ -100,7 +100,7 @@ export default function Footer() {
 
           <div>
             <p className="flex items-center gap-2 text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-              <MapPin className="h-3.5 w-3.5 text-accent" /> Find us
+              <MapPin className="h-3.5 w-3.5 text-accent" /> Contact Us
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
               {CONTACT.addressLine1}

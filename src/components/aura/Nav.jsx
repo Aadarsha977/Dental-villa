@@ -13,6 +13,7 @@ export const NAV_LINKS = [
   { id: 'journey', label: 'Patient Comfort' },
   { id: 'transformations', label: 'Transformations' },
   { id: 'team', label: 'Doctors' },
+  { id: 'contact', label: 'Contact Us' },
 ];
 
 export const RESERVE_HREF = whatsappHref('Hello Dental Villa, I would like to reserve an appointment.');
@@ -39,6 +40,12 @@ export default function Nav() {
           current = id;
         }
       });
+      if (
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 24
+      ) {
+        current = 'contact';
+      }
       setActive(current);
     };
     onScroll();
@@ -72,7 +79,7 @@ export default function Nav() {
                 href={`#${link.id}`}
                 onClick={() => setActive(link.id)}
                 className={cn(
-                  'relative whitespace-nowrap px-2 py-2 text-xs transition-colors duration-200 hover:text-foreground lg:px-3.5 lg:text-sm',
+                  'relative whitespace-nowrap px-1.5 py-2 text-[11px] transition-colors duration-200 hover:text-foreground lg:px-2.5 lg:text-xs xl:px-3.5 xl:text-sm',
                   active === link.id ? 'text-foreground' : 'text-muted-foreground',
                 )}
               >
