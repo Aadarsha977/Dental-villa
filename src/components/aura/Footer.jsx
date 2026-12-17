@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, Globe, Mail, MapPin, ShieldCheck, Train } from 'lucide-react';
+import { Clock, Globe, Mail, MapPin, Train } from 'lucide-react';
 import ClinicLogo from '@/components/aura/ClinicLogo';
 import { CONTACT, HOURS, MAPS_EMBED_SRC, MAPS_HREF, whatsappHref } from '@/components/aura/clinic';
 
@@ -16,6 +16,12 @@ const DIRECTIONS_HREF =
   'https://www.google.com/maps/dir/?api=1&destination=' +
   encodeURIComponent('Dental Villa Orthodontic Center Balkhu Kuleshwor Road Kathmandu Nepal');
 
+const SOCIAL_LINKS = [
+  { label: 'Facebook', href: CONTACT.social.facebook },
+  { label: 'Instagram', href: CONTACT.social.instagram },
+  { label: 'TikTok', href: CONTACT.social.tiktok },
+];
+
 export default function Footer() {
   return (
     <footer id="contact" className="relative scroll-mt-24 border-t border-border pb-28 pt-16 sm:pb-16">
@@ -28,18 +34,20 @@ export default function Footer() {
             </p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
               Dental Villa- Orthodontic Center and Speciality Dental Clinic at Balkhu, Kuleshwor
-              Road (Near Nepal SBI Bank), Kathmandu. Braces, implants, root canal therapy, oral
-              surgery &amp; gentle family dentistry.
+              Road (Near Nepal SBI Bank), Kathmandu.
             </p>
             <div className="mt-5 flex flex-wrap items-center gap-2.5">
-              <a
-                href={CONTACT.social.facebook}
-                target="_blank"
-                rel="noreferrer"
-                className="glass-panel inline-flex items-center rounded-full px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
-              >
-                Facebook
-              </a>
+              {SOCIAL_LINKS.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="glass-panel inline-flex items-center rounded-full px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+                >
+                  {item.label}
+                </a>
+              ))}
               <a
                 href={CONTACT.social.officialWebsite}
                 target="_blank"
@@ -142,10 +150,6 @@ export default function Footer() {
         <div className="mt-14 flex flex-col gap-4 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {CONTACT.name}.</p>
           <div className="flex flex-wrap items-center gap-4">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 font-medium text-foreground">
-              <ShieldCheck className="h-3.5 w-3.5 text-primary" />
-              NMC Registered Specialists
-            </span>
             <span>Free Consultation · Open Parking · Universal Sterilization</span>
           </div>
         </div>
